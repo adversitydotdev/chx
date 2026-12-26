@@ -1,4 +1,4 @@
-module github.com/EpykLab/chx
+module github.com/adversitydotdev/chx
 
 go 1.25.0
 
